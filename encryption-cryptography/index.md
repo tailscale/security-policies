@@ -42,7 +42,7 @@ End user devices must have full-disk encryption enabled where the operating syst
 
 Cryptographic keys must be protected against unauthorized access throughout their lifecycle, and access to keys is limited on a need-to-know basis consistent with the Access Control policy.
 
-For the customer-facing service, private encryption keys are generated on and never leave a customer's devices. Only public keys are exchanged with and distributed by the coordination server. Tailscale does not have access to customer private keys and therefore cannot decrypt customer data. Customers may further reduce reliance on the coordination server for key distribution by using [Tailnet lock](/https://tailscale.com/docs/features/tailnet-lock), which allows trusted nodes in a tailnet to sign and verify the public keys of other nodes.
+For the customer-facing service, private encryption keys are generated on and never leave a customer's devices. Only public keys are exchanged with and distributed by the coordination server. Tailscale does not have access to customer private keys and therefore cannot decrypt customer data. Customers may further reduce reliance on the coordination server for key distribution by using [Tailnet lock](https://tailscale.com/docs/features/tailnet-lock), which allows trusted nodes in a tailnet to sign and verify the public keys of other nodes.
 
 #### Cryptographic standards
 
